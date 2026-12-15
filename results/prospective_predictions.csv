@@ -1,0 +1,351 @@
+step,y,pred,model
+0,10.15,10.870827559671662,"GP (Matérn-5/2, ARD)"
+0,10.88,10.85515448607692,"GP (Matérn-5/2, ARD)"
+0,10.3,8.92040622236972,"GP (Matérn-5/2, ARD)"
+0,8.35,9.188936184507314,"GP (Matérn-5/2, ARD)"
+0,9.05,9.101712091708986,"GP (Matérn-5/2, ARD)"
+1,10.11,10.201489772490879,"GP (Matérn-5/2, ARD)"
+1,10.24,10.810680716427552,"GP (Matérn-5/2, ARD)"
+1,10.52,10.631048875974807,"GP (Matérn-5/2, ARD)"
+1,8.23,7.033340416470795,"GP (Matérn-5/2, ARD)"
+1,9.52,9.913082673773866,"GP (Matérn-5/2, ARD)"
+2,10.08,10.288134120472726,"GP (Matérn-5/2, ARD)"
+2,11.03,10.365898828523044,"GP (Matérn-5/2, ARD)"
+2,10.76,10.038057269831784,"GP (Matérn-5/2, ARD)"
+2,9.63,10.198537090769497,"GP (Matérn-5/2, ARD)"
+2,10.26,9.727861166362956,"GP (Matérn-5/2, ARD)"
+3,10.25,9.578251262513962,"GP (Matérn-5/2, ARD)"
+3,9.62,8.859087298110634,"GP (Matérn-5/2, ARD)"
+3,9.94,8.852565760408563,"GP (Matérn-5/2, ARD)"
+3,9.41,8.100446788762607,"GP (Matérn-5/2, ARD)"
+3,9.22,7.955294465591082,"GP (Matérn-5/2, ARD)"
+4,9.68,9.365965758648404,"GP (Matérn-5/2, ARD)"
+4,9.03,9.244006554728998,"GP (Matérn-5/2, ARD)"
+4,9.84,8.93549179327854,"GP (Matérn-5/2, ARD)"
+4,9.1,9.042403612326737,"GP (Matérn-5/2, ARD)"
+4,9.62,9.533439201204462,"GP (Matérn-5/2, ARD)"
+5,9.18,9.129815944783648,"GP (Matérn-5/2, ARD)"
+5,9.45,9.248725108528266,"GP (Matérn-5/2, ARD)"
+5,9.21,9.716788495439534,"GP (Matérn-5/2, ARD)"
+5,9.3,9.618049526422215,"GP (Matérn-5/2, ARD)"
+5,9.09,9.12981594478365,"GP (Matérn-5/2, ARD)"
+6,11.58,10.565502088041908,"GP (Matérn-5/2, ARD)"
+6,11.15,10.593542469831412,"GP (Matérn-5/2, ARD)"
+6,10.98,10.489488634227015,"GP (Matérn-5/2, ARD)"
+6,10.85,10.471181253517512,"GP (Matérn-5/2, ARD)"
+6,10.9,10.520334767091974,"GP (Matérn-5/2, ARD)"
+0,10.15,10.00176799999999,RF (original settings)
+0,10.88,9.92955199999997,RF (original settings)
+0,10.3,7.770063999999965,RF (original settings)
+0,8.35,9.121352,RF (original settings)
+0,9.05,9.403679999999968,RF (original settings)
+1,10.11,9.922291999999999,RF (original settings)
+1,10.24,9.747791999999956,RF (original settings)
+1,10.52,9.718592000000056,RF (original settings)
+1,8.23,7.377107999999998,RF (original settings)
+1,9.52,9.102995999999967,RF (original settings)
+2,10.08,9.692256000000041,RF (original settings)
+2,11.03,9.96042000000002,RF (original settings)
+2,10.76,9.734140000000025,RF (original settings)
+2,9.63,9.403647999999976,RF (original settings)
+2,10.26,9.419284000000001,RF (original settings)
+3,10.25,9.487324000000061,RF (original settings)
+3,9.62,8.962260000000004,RF (original settings)
+3,9.94,9.060824000000027,RF (original settings)
+3,9.41,8.957536000000005,RF (original settings)
+3,9.22,9.296808000000018,RF (original settings)
+4,9.68,9.48992399999999,RF (original settings)
+4,9.03,9.26166800000005,RF (original settings)
+4,9.84,9.222923999999983,RF (original settings)
+4,9.1,9.471773999999957,RF (original settings)
+4,9.62,9.492259999999998,RF (original settings)
+5,9.18,9.23618587619047,RF (original settings)
+5,9.45,9.303684676190489,RF (original settings)
+5,9.21,9.646494438095218,RF (original settings)
+5,9.3,9.40033230476186,RF (original settings)
+5,9.09,9.23618587619047,RF (original settings)
+6,11.58,10.781037333333355,RF (original settings)
+6,11.15,10.781037333333355,RF (original settings)
+6,10.98,10.781037333333355,RF (original settings)
+6,10.85,10.692282399999934,RF (original settings)
+6,10.9,10.586325333333411,RF (original settings)
+0,10.15,10.629442864201152,Gradient boosting (tuned)
+0,10.88,10.665930605236975,Gradient boosting (tuned)
+0,10.3,8.443689677876822,Gradient boosting (tuned)
+0,8.35,9.210067457873098,Gradient boosting (tuned)
+0,9.05,9.596263113339157,Gradient boosting (tuned)
+1,10.11,9.96994252006817,Gradient boosting (tuned)
+1,10.24,10.099050017949043,Gradient boosting (tuned)
+1,10.52,10.08616099167737,Gradient boosting (tuned)
+1,8.23,7.657514567258389,Gradient boosting (tuned)
+1,9.52,9.365385776512664,Gradient boosting (tuned)
+2,10.08,9.647465897708916,Gradient boosting (tuned)
+2,11.03,10.24402984059989,Gradient boosting (tuned)
+2,10.76,9.851486806057377,Gradient boosting (tuned)
+2,9.63,9.678440758248655,Gradient boosting (tuned)
+2,10.26,9.631625056860866,Gradient boosting (tuned)
+3,10.25,9.374460430395771,Gradient boosting (tuned)
+3,9.62,9.439429720939122,Gradient boosting (tuned)
+3,9.94,9.345659656179006,Gradient boosting (tuned)
+3,9.41,8.959435169509433,Gradient boosting (tuned)
+3,9.22,9.550339861984876,Gradient boosting (tuned)
+4,9.68,9.135437839576433,Gradient boosting (tuned)
+4,9.03,9.379212170782646,Gradient boosting (tuned)
+4,9.84,8.977136155782375,Gradient boosting (tuned)
+4,9.1,9.595020233570978,Gradient boosting (tuned)
+4,9.62,9.591171251694098,Gradient boosting (tuned)
+5,9.18,9.31728172969116,Gradient boosting (tuned)
+5,9.45,9.339386233949229,Gradient boosting (tuned)
+5,9.21,9.597005349722123,Gradient boosting (tuned)
+5,9.3,9.23237967482447,Gradient boosting (tuned)
+5,9.09,9.31728172969116,Gradient boosting (tuned)
+6,11.58,10.564396143274598,Gradient boosting (tuned)
+6,11.15,10.564396143274598,Gradient boosting (tuned)
+6,10.98,10.564396143274598,Gradient boosting (tuned)
+6,10.85,10.50230986169044,Gradient boosting (tuned)
+6,10.9,10.472601281658731,Gradient boosting (tuned)
+0,10.15,10.099455999999952,Extremely randomised trees
+0,10.88,10.182075999999935,Extremely randomised trees
+0,10.3,8.057047999999948,Extremely randomised trees
+0,8.35,9.174320000000007,Extremely randomised trees
+0,9.05,9.244659999999964,Extremely randomised trees
+1,10.11,9.98566799999995,Extremely randomised trees
+1,10.24,10.492347999999923,Extremely randomised trees
+1,10.52,10.162996000000076,Extremely randomised trees
+1,8.23,7.095028000000002,Extremely randomised trees
+1,9.52,9.571887999999957,Extremely randomised trees
+2,10.08,9.200252000000031,Extremely randomised trees
+2,11.03,9.979612,Extremely randomised trees
+2,10.76,9.302908000000018,Extremely randomised trees
+2,9.63,9.508131999999932,Extremely randomised trees
+2,10.26,8.590899999999987,Extremely randomised trees
+3,10.25,9.273388000000065,Extremely randomised trees
+3,9.62,8.72191599999999,Extremely randomised trees
+3,9.94,8.803808,Extremely randomised trees
+3,9.41,8.913088,Extremely randomised trees
+3,9.22,9.181576000000003,Extremely randomised trees
+4,9.68,9.966619999999978,Extremely randomised trees
+4,9.03,9.050000000000084,Extremely randomised trees
+4,9.84,9.275251999999977,Extremely randomised trees
+4,9.1,9.384259999999939,Extremely randomised trees
+4,9.62,9.200176000000036,Extremely randomised trees
+5,9.18,9.244911999999948,Extremely randomised trees
+5,9.45,9.305947999999976,Extremely randomised trees
+5,9.21,9.744435999999983,Extremely randomised trees
+5,9.3,9.416579999999932,Extremely randomised trees
+5,9.09,9.244911999999948,Extremely randomised trees
+6,11.58,10.262480000000064,Extremely randomised trees
+6,11.15,10.747008000000019,Extremely randomised trees
+6,10.98,10.858988000000021,Extremely randomised trees
+6,10.85,10.47785199999993,Extremely randomised trees
+6,10.9,10.69840000000006,Extremely randomised trees
+0,10.15,9.819597872346758,Quadratic ridge
+0,10.88,9.890623376727957,Quadratic ridge
+0,10.3,7.895772788878328,Quadratic ridge
+0,8.35,8.850170449058286,Quadratic ridge
+0,9.05,9.607479099946605,Quadratic ridge
+1,10.11,9.43576943640987,Quadratic ridge
+1,10.24,9.328764448772128,Quadratic ridge
+1,10.52,9.29293212153128,Quadratic ridge
+1,8.23,8.238590652505042,Quadratic ridge
+1,9.52,8.927221936162063,Quadratic ridge
+2,10.08,9.070296102591184,Quadratic ridge
+2,11.03,9.168461428739812,Quadratic ridge
+2,10.76,8.94690820193734,Quadratic ridge
+2,9.63,8.706594223465213,Quadratic ridge
+2,10.26,8.685160801469026,Quadratic ridge
+3,10.25,8.629028043255179,Quadratic ridge
+3,9.62,9.349464186842019,Quadratic ridge
+3,9.94,9.233319411194897,Quadratic ridge
+3,9.41,8.782173250236449,Quadratic ridge
+3,9.22,8.735365831399095,Quadratic ridge
+4,9.68,9.209230371271694,Quadratic ridge
+4,9.03,9.876662370677163,Quadratic ridge
+4,9.84,8.693520916856732,Quadratic ridge
+4,9.1,9.087136198686434,Quadratic ridge
+4,9.62,9.405425665492844,Quadratic ridge
+5,9.18,9.713480787963022,Quadratic ridge
+5,9.45,9.933427002082476,Quadratic ridge
+5,9.21,9.54471595364017,Quadratic ridge
+5,9.3,9.07031740964451,Quadratic ridge
+5,9.09,9.713480787963022,Quadratic ridge
+6,11.58,9.669440468125341,Quadratic ridge
+6,11.15,10.010338244568993,Quadratic ridge
+6,10.98,9.984888011576409,Quadratic ridge
+6,10.85,10.085523235375533,Quadratic ridge
+6,10.9,10.069174638706832,Quadratic ridge
+0,10.15,9.277910020872525,SVR (tuned)
+0,10.88,9.901119711931246,SVR (tuned)
+0,10.3,7.867458225193635,SVR (tuned)
+0,8.35,9.182711742328468,SVR (tuned)
+0,9.05,10.03171599477017,SVR (tuned)
+1,10.11,9.87717187097789,SVR (tuned)
+1,10.24,9.250080641483123,SVR (tuned)
+1,10.52,10.014801165615921,SVR (tuned)
+1,8.23,8.351140269845397,SVR (tuned)
+1,9.52,8.405146536099775,SVR (tuned)
+2,10.08,9.400264647016025,SVR (tuned)
+2,11.03,9.724011530034366,SVR (tuned)
+2,10.76,9.426690185966285,SVR (tuned)
+2,9.63,8.825195930026775,SVR (tuned)
+2,10.26,8.911108349724708,SVR (tuned)
+3,10.25,8.314413946306807,SVR (tuned)
+3,9.62,9.769434481151144,SVR (tuned)
+3,9.94,9.620706497353003,SVR (tuned)
+3,9.41,8.233875013581502,SVR (tuned)
+3,9.22,9.141388112445163,SVR (tuned)
+4,9.68,9.389685669989678,SVR (tuned)
+4,9.03,9.618493590781004,SVR (tuned)
+4,9.84,8.586413624747067,SVR (tuned)
+4,9.1,9.524476041918216,SVR (tuned)
+4,9.62,9.30543230873459,SVR (tuned)
+5,9.18,9.438656774701478,SVR (tuned)
+5,9.45,9.479243702284815,SVR (tuned)
+5,9.21,9.493063143811215,SVR (tuned)
+5,9.3,9.142931432781099,SVR (tuned)
+5,9.09,9.438656774701478,SVR (tuned)
+6,11.58,10.364335364163278,SVR (tuned)
+6,11.15,10.859155764643152,SVR (tuned)
+6,10.98,10.73233393820252,SVR (tuned)
+6,10.85,10.602846846450111,SVR (tuned)
+6,10.9,10.767739906141756,SVR (tuned)
+0,10.15,9.757581568140173,k-nearest neighbours (tuned)
+0,10.88,9.77173715488458,k-nearest neighbours (tuned)
+0,10.3,8.087081112125492,k-nearest neighbours (tuned)
+0,8.35,8.7964234117583,k-nearest neighbours (tuned)
+0,9.05,9.477692944873183,k-nearest neighbours (tuned)
+1,10.11,10.312510670240968,k-nearest neighbours (tuned)
+1,10.24,9.22318817959521,k-nearest neighbours (tuned)
+1,10.52,10.449397339331306,k-nearest neighbours (tuned)
+1,8.23,7.333111096269394,k-nearest neighbours (tuned)
+1,9.52,8.576024509694516,k-nearest neighbours (tuned)
+2,10.08,10.308304237881092,k-nearest neighbours (tuned)
+2,11.03,9.971498008936564,k-nearest neighbours (tuned)
+2,10.76,10.252691052802021,k-nearest neighbours (tuned)
+2,9.63,8.442004163863952,k-nearest neighbours (tuned)
+2,10.26,7.692966428945141,k-nearest neighbours (tuned)
+3,10.25,8.675283259344067,k-nearest neighbours (tuned)
+3,9.62,8.728009814349733,k-nearest neighbours (tuned)
+3,9.94,8.951156771834187,k-nearest neighbours (tuned)
+3,9.41,8.154145561753655,k-nearest neighbours (tuned)
+3,9.22,8.500888295645769,k-nearest neighbours (tuned)
+4,9.68,9.332765070649,k-nearest neighbours (tuned)
+4,9.03,9.414666666666667,k-nearest neighbours (tuned)
+4,9.84,8.95166337593584,k-nearest neighbours (tuned)
+4,9.1,9.221317344536052,k-nearest neighbours (tuned)
+4,9.62,9.583558047960043,k-nearest neighbours (tuned)
+5,9.18,9.137882884828917,k-nearest neighbours (tuned)
+5,9.45,9.075255718249243,k-nearest neighbours (tuned)
+5,9.21,9.42710102316677,k-nearest neighbours (tuned)
+5,9.3,9.009277635804768,k-nearest neighbours (tuned)
+5,9.09,9.137882884828917,k-nearest neighbours (tuned)
+6,11.58,10.66426402560767,k-nearest neighbours (tuned)
+6,11.15,10.849871622547568,k-nearest neighbours (tuned)
+6,10.98,10.817326500042935,k-nearest neighbours (tuned)
+6,10.85,10.315304420923464,k-nearest neighbours (tuned)
+6,10.9,10.54200195505658,k-nearest neighbours (tuned)
+0,10.15,8.890346941339399,SVR (original settings)
+0,10.88,9.427379143739634,SVR (original settings)
+0,10.3,8.108513555230308,SVR (original settings)
+0,8.35,8.778271124697554,SVR (original settings)
+0,9.05,8.438780486311636,SVR (original settings)
+1,10.11,9.629350475332739,SVR (original settings)
+1,10.24,8.844497851213402,SVR (original settings)
+1,10.52,9.804120917380793,SVR (original settings)
+1,8.23,7.393230427813562,SVR (original settings)
+1,9.52,8.179450851323232,SVR (original settings)
+2,10.08,9.959895890847438,SVR (original settings)
+2,11.03,9.186149415449474,SVR (original settings)
+2,10.76,9.660457590520242,SVR (original settings)
+2,9.63,8.43075923540555,SVR (original settings)
+2,10.26,7.859765661339492,SVR (original settings)
+3,10.25,7.814402650995657,SVR (original settings)
+3,9.62,9.28086813785347,SVR (original settings)
+3,9.94,9.27861242851263,SVR (original settings)
+3,9.41,7.907546303733242,SVR (original settings)
+3,9.22,8.498819543602497,SVR (original settings)
+4,9.68,8.942023980740194,SVR (original settings)
+4,9.03,9.039871307861002,SVR (original settings)
+4,9.84,8.23805443950479,SVR (original settings)
+4,9.1,9.531466930080152,SVR (original settings)
+4,9.62,8.672996814837306,SVR (original settings)
+5,9.18,9.08999108978953,SVR (original settings)
+5,9.45,8.764060511440517,SVR (original settings)
+5,9.21,9.316629449698816,SVR (original settings)
+5,9.3,8.773575435896147,SVR (original settings)
+5,9.09,9.08999108978953,SVR (original settings)
+6,11.58,10.593400697210402,SVR (original settings)
+6,11.15,11.558759738305376,SVR (original settings)
+6,10.98,11.232671755757533,SVR (original settings)
+6,10.85,10.883624035127745,SVR (original settings)
+6,10.9,10.953076228927817,SVR (original settings)
+0,10.15,9.349577477104194,Linear regression
+0,10.88,9.334827477104195,Linear regression
+0,10.3,6.966827477104194,Linear regression
+0,8.35,8.708625140268074,Linear regression
+0,9.05,9.527375140268076,Linear regression
+1,10.11,8.932851335102898,Linear regression
+1,10.24,9.429754030562211,Linear regression
+1,10.52,8.855623466206524,Linear regression
+1,8.23,8.73681943567543,Linear regression
+1,9.52,8.664202544298405,Linear regression
+2,10.08,8.361152306357273,Linear regression
+2,11.03,8.964539072720656,Linear regression
+2,10.76,8.256645668502022,Linear regression
+2,9.63,8.860032434865406,Linear regression
+2,10.26,8.152139030646772,Linear regression
+3,10.25,8.329113893642198,Linear regression
+3,9.62,8.986298555130189,Linear regression
+3,9.94,8.87769610290579,Linear regression
+3,9.41,9.978384694296157,Linear regression
+3,9.22,9.761179789847361,Linear regression
+4,9.68,8.896124537438174,Linear regression
+4,9.03,9.8934898136507,Linear regression
+4,9.84,9.764418142162492,Linear regression
+4,9.1,9.863884691124285,Linear regression
+4,9.62,10.761783418375018,Linear regression
+5,9.18,9.833172163819864,Linear regression
+5,9.45,9.760810201174678,Linear regression
+5,9.21,10.602404389610076,Linear regression
+5,9.3,10.710947333577852,Linear regression
+5,9.09,9.833172163819864,Linear regression
+6,11.58,8.813462570600018,Linear regression
+6,11.15,9.475069786536334,Linear regression
+6,10.98,9.469219820742797,Linear regression
+6,10.85,9.856672157735844,Linear regression
+6,10.9,9.479447006893762,Linear regression
+0,10.15,10.49,Original reported predictions
+0,10.88,9.96,Original reported predictions
+0,10.3,9.71,Original reported predictions
+0,8.35,8.93,Original reported predictions
+0,9.05,9.33,Original reported predictions
+1,10.11,10.14,Original reported predictions
+1,10.24,9.88,Original reported predictions
+1,10.52,9.52,Original reported predictions
+1,8.23,9.57,Original reported predictions
+1,9.52,9.65,Original reported predictions
+2,10.08,10.27,Original reported predictions
+2,11.03,10.23,Original reported predictions
+2,10.76,10.03,Original reported predictions
+2,9.63,9.9,Original reported predictions
+2,10.26,10.31,Original reported predictions
+3,10.25,9.44,Original reported predictions
+3,9.62,9.12,Original reported predictions
+3,9.94,9.37,Original reported predictions
+3,9.41,8.91,Original reported predictions
+3,9.22,9.43,Original reported predictions
+4,9.68,9.4,Original reported predictions
+4,9.03,9.3,Original reported predictions
+4,9.84,9.3,Original reported predictions
+4,9.1,9.24,Original reported predictions
+4,9.62,9.0,Original reported predictions
+5,9.18,9.04,Original reported predictions
+5,9.45,9.28,Original reported predictions
+5,9.21,9.06,Original reported predictions
+5,9.3,8.99,Original reported predictions
+5,9.09,9.16,Original reported predictions
+6,11.58,11.01,Original reported predictions
+6,11.15,10.92,Original reported predictions
+6,10.98,10.92,Original reported predictions
+6,10.85,10.88,Original reported predictions
+6,10.9,10.88,Original reported predictions
