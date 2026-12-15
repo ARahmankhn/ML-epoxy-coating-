@@ -58,24 +58,21 @@ fig.savefig("figs/figure1.png", bbox_inches="tight"); plt.close(fig)
 # ---------------- Figure 2 -------------------------------------------------------
 pre = d[d.stage != "bo"].reset_index(drop=True)
 X = pre[FEATS].to_numpy(float); y = pre.y.to_numpy(); g = pre.group.to_numpy()
-import os
-if os.path.exists("results/oof_gp_rf.npy"):
-    _, gp_oof, rf_oof = np.load("results/oof_gp_rf.npy")
-else:
-    gp_oof = np.mean([p for p, _ in pooled_cv(lambda r: GP(restarts=5, seed=r), X, y, g, repeats=10)], 0)
-    rf_oof = np.mean([p for p, _ in pooled_cv(lambda r: rf(seed=r), X, y, g, repeats=10)], 0)
-    np.save("results/oof_gp_rf.npy", np.stack([y, gp_oof, rf_oof]))
-
+oo = pd.read_csv("results/oof_gp_rf.csv"); y, gp_oof, rf_oof = oo.y.values, oo.GP.values, oo.RF.values
 fig, axs = plt.subplots(1, 3, figsize=(7.4, 2.8), gridspec_kw={"width_ratios": [1.25, 1, 1.15], "wspace": 0.55})
-models = [("GP (Matérn-5/2, ARD)", .720, .043), ("RF, original settings", .976, .043), ("Gradient boosting", 1.006, .072),
-          ("Extra trees", 1.034, .037), ("Quadratic ridge", 1.039, .032), ("SVR, tuned", 1.092, .041),
-          ("k-NN, tuned", 1.137, .032), ("SVR, original settings", 1.201, .047), ("Linear regression", 1.323, .016)]
+mc = pd.read_csv("results/model_comparison.csv").sort_values("RMSE")
+short = {"GP (Matérn-5/2, ARD)": "GP (Matérn-5/2, ARD)", "RF (original settings)": "RF, original settings",
+         "Gradient boosting (tuned)": "Gradient boosting", "Extremely randomised trees": "Extra trees",
+         "Quadratic ridge": "Quadratic ridge", "SVR (tuned)": "SVR, tuned", "k-nearest neighbours (tuned)": "k-NN, tuned",
+         "SVR (original settings)": "SVR, original settings", "Linear regression": "Linear regression"}
+models = [(short[m], r, e) for m, r, e in zip(mc.model, mc.RMSE, mc.RMSE_sd)]
+rms_sd = float(np.sqrt((d.sd ** 2).mean()))
 ax = axs[0]; letter(ax, "a")
 yy = np.arange(len(models))[::-1]
-ax.barh(yy, [m[1] for m in models], xerr=[m[2] for m in models], color=["#2b6cb0"] + ["#a0aec0"] * 8, capsize=2, height=0.65)
+ax.barh(yy, [m[1] for m in models], xerr=[m[2] for m in models], color=["#2b6cb0" if m[0].startswith("GP") else "#a0aec0" for m in models], capsize=2, height=0.65)
 ax.set_yticks(yy); ax.set_yticklabels([m[0] for m in models], fontsize=7)
-ax.axvline(0.604, ls="--", color="k", lw=0.8)
-ax.text(0.604, len(models) - 0.35, " RMS replicate SD (0.60)", fontsize=6.5, va="bottom", ha="left")
+ax.axvline(rms_sd, ls="--", color="k", lw=0.8)
+ax.text(rms_sd, len(models) - 0.35, f" RMS replicate SD ({rms_sd:.2f})", fontsize=6.5, va="bottom", ha="left")
 ax.set_xlim(0, 1.45); ax.set_ylim(-0.6, len(models) + 0.2)
 ax.set_xlabel("Pooled out-of-fold RMSE (lg units)")
 ax = axs[1]; letter(ax, "b")
@@ -86,23 +83,24 @@ ax.set_xlim(4, 12); ax.set_ylim(4, 12); ax.set_aspect("equal")
 ax.set_xlabel("Measured lg|Z|$_{0.01\\,Hz}$"); ax.set_ylabel("Out-of-fold prediction")
 ax.legend(loc="upper left", frameon=False, fontsize=6.5, handletextpad=0.2)
 ax = axs[2]; letter(ax, "c")
-prot = [("Per-fold mean,\n10-fold CV", .497, .168, .676), ("Pooled\nout-of-fold", .696, .696, .696),
-        ("Out-of-bag", .706, .692, .721), ("80/20 split,\nnotebook seed", .710, .675, .741), ("80/20 split,\nother seeds", .705, .440, .891)]
+pc = pd.read_csv("results/protocol_sensitivity.csv")
+plab = ["Per-fold mean,\n10-fold CV", "Pooled\nout-of-fold", "Out-of-bag", "80/20 split,\nnotebook seed", "80/20 split,\nother seeds"]
+prot = [(l, m, lo, hi) for l, m, lo, hi in zip(plab, pc.R2, pc.R2_min, pc.R2_max)]
 xx = np.arange(len(prot))
 for i, (nm, m, lo, hi) in enumerate(prot):
     ax.errorbar(i, m, yerr=[[m - lo], [hi - m]], fmt="o", color="#2b6cb0", capsize=3, ms=5)
 ax.axhline(0.709, ls="--", color="#c53030", lw=0.9, label="Reported in source (0.709)")
-ax.legend(loc="upper left", frameon=False, fontsize=6.5)
+ax.legend(loc="lower left", bbox_to_anchor=(0.12, 0.0), frameon=False, fontsize=6.5)
 ax.set_xticks(xx); ax.set_xticklabels([p[0] for p in prot], fontsize=6.3, rotation=40, ha="right")
-ax.set_ylim(0.1, 1.0); ax.set_ylabel("R² (RF, original settings)")
+ax.set_ylim(-0.1, 1.0); ax.set_ylabel("R² (RF, original settings)")
 fig.savefig("figs/figure2.png", bbox_inches="tight"); plt.close(fig)
 
 # ---------------- Figure 4 -------------------------------------------------------
 na = json.load(open("results/new_analyses.json"))
 nom = [0.5, 0.683, 0.8, 0.9, 0.95]
-cov = {"GP (fitted noise)": [0.448, 0.642, 0.758, 0.881, 0.910],
-       "RF tree spread": [0.540, 0.719, 0.857, 0.955, 0.979],
-       "RF + CV+ conformal": [0.534, 0.725, 0.818, 0.893, 0.955],
+cal = pd.read_csv("results/calibration.csv")
+cov = {"GP (fitted noise)": cal["GP coverage"].tolist(), "RF tree spread": cal["RF tree-spread coverage"].tolist(),
+       "RF + CV+ conformal": cal["RF + CV+ coverage"].tolist(),
        "GP, per-point noise (n = 3)": na["calib_hetero_n3"]["coverage"]}
 sty = {"GP (fitted noise)": ("#2b6cb0", "o", "-"), "RF tree spread": ("#dd6b20", "s", "-"),
        "RF + CV+ conformal": ("#2f855a", "^", "-"), "GP, per-point noise (n = 3)": ("#6b46c1", "D", ":")}

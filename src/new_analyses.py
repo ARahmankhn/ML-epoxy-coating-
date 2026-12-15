@@ -101,18 +101,16 @@ def wilson(k, n, a=0.05):
     c = (ph + z * z / (2 * n)) / (1 + z * z / n); h = z * np.sqrt(ph * (1 - ph) / n + z * z / (4 * n * n)) / (1 + z * z / n)
     return round(c - h, 3), round(c + h, 3)
 
+cg = dict(zip(out['calib_homo']['levels'], out['calib_homo']['coverage']))
+k683, k95 = round(cg[0.683] * 67), round(cg[0.95] * 67)
 out['wilson'] = {
-    'GP 0.642 @0.683 (n=67)': wilson(round(0.642 * 67), 67), 'GP 0.910 @0.95 (n=67)': wilson(round(0.910 * 67), 67),
-    'GP 0.448 @0.50 (n=67)': wilson(round(0.448 * 67), 67), 'GP 0.758 @0.80 (n=67)': wilson(round(0.758 * 67), 67),
-    'RF tree 0.955 @0.90 (n=67)': wilson(round(0.955 * 67), 67),
+    f'GP {cg[0.683]:.3f} @0.683 (n=67)': wilson(k683, 67), f'GP {cg[0.95]:.3f} @0.95 (n=67)': wilson(k95, 67),
     'prospective 7/30 @1sigma': wilson(7, 30), 'prospective 18/30 @2sigma': wilson(18, 30),
     'prospective+meas 21/30 @1sigma': wilson(21, 30), 'prospective+meas 29/30 @2sigma': wilson(29, 30),
 }
-# exact binomial tests against nominal
 out['binom_p'] = {
-    'GP 43/67 vs 0.683': stats.binomtest(round(0.642 * 67), 67, 0.683).pvalue,
-    'GP 61/67 vs 0.95': stats.binomtest(round(0.910 * 67), 67, 0.95).pvalue,
-    'GP 30/67 vs 0.50': stats.binomtest(round(0.448 * 67), 67, 0.50).pvalue,
+    f'GP {k683}/67 vs 0.683': stats.binomtest(k683, 67, 0.683).pvalue,
+    f'GP {k95}/67 vs 0.95': stats.binomtest(k95, 67, 0.95).pvalue,
     'prospective 7/30 vs 0.683': stats.binomtest(7, 30, 0.683).pvalue,
     'prospective 18/30 vs 0.954': stats.binomtest(18, 30, 0.954).pvalue,
 }

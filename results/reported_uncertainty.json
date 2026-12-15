@@ -1,0 +1,10 @@
+{
+ "n": 30,
+ "within1": 0.23333333333333334,
+ "within2": 0.6,
+ "within1_meas": 0.7,
+ "within2_meas": 0.9666666666666667,
+ "rmse": 0.5321747833184131,
+ "median_pred_sd": 0.2,
+ "median_meas_sd": 0.49
+}
