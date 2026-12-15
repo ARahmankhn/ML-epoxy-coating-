@@ -1,0 +1,33 @@
+{
+  "title": "Code and data for: What can small-data machine learning reliably tell us about self-healing epoxy coating design? A re-analysis of published impedance data",
+  "upload_type": "software",
+  "version": "1.0.1",
+  "description": "Data, analysis scripts, results and figures for the manuscript \"What can small-data machine learning reliably tell us about self-healing epoxy coating design? A re-analysis of published impedance data\". The repository contains the 67 measured low-frequency impedance values (lg|Z| at 0.01 Hz) of scratched self-healing epoxy coatings transcribed from Liu et al., npj Materials Degradation 8, 11 (2024) (CC BY 4.0), and Python scripts that reproduce every table and figure: nine-model comparison under grouped cross-validation, validation-protocol sensitivity, a prospective test, uncertainty calibration, ANOVA and exact Shapley analysis, and a semi-synthetic benchmark of experiment-selection strategies. See README.md for the order in which to run the scripts; results/KEY_RESULTS.md lists every number in the paper.",
+  "creators": [
+    {
+      "name": "Rahman, Abdul",
+      "affiliation": "Pakistan Council of Scientific and Industrial Research (PCSIR), Lahore, Pakistan"
+    }
+  ],
+  "license": "MIT",
+  "access_right": "open",
+  "keywords": [
+    "self-healing coatings",
+    "epoxy",
+    "electrochemical impedance spectroscopy",
+    "machine learning",
+    "small data",
+    "Gaussian process",
+    "uncertainty calibration",
+    "Bayesian optimisation",
+    "reproducibility"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.1038/s41529-024-00427-z",
+      "relation": "isDerivedFrom",
+      "scheme": "doi",
+      "resource_type": "publication-article"
+    }
+  ]
+}
